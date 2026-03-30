@@ -1,0 +1,18 @@
+Descripción del problema
+El sistema original de inventario y pedidos utilizaba estructuras de datos simples, lo que dificultaba el manejo eficiente de información dinámica y el control de procesos como el historial de acciones y el orden de atención de pedidos.
+Solución implementada
+Para optimizar el sistema, se implementaron estructuras de datos avanzadas que permiten un manejo más eficiente y organizado de la información:
+•	Lista enlazada: utilizada para gestionar el inventario de productos de forma dinámica.
+•	Cola (FIFO): utilizada para administrar los pedidos pendientes en orden de llegada.
+•	Pila (Stack): utilizada para registrar el historial de acciones y permitir la funcionalidad de deshacer.
+Justificación de las estructuras de datos
+La lista enlazada permite insertar y eliminar productos sin necesidad de reorganizar toda la estructura, lo cual es ideal para inventarios cambiantes.
+La cola FIFO asegura que los pedidos se atiendan en el mismo orden en que fueron recibidos, simulando el comportamiento real de un sistema de atención.
+La pila facilita el registro de acciones recientes y permite implementar la funcionalidad de deshacer, lo cual mejora la trazabilidad y el control del sistema.
+Instrucciones de ejecución
+1. Asegúrese de tener Python instalado en su sistema.
+2. Descargue el archivo reto3_inventario.py.
+3. Ejecute el programa con el siguiente comando en la terminal:
+python reto3_inventario.py
+Estructura del proyecto
+reto3_inventario.py: Contiene la implementación de las estructuras de datos y la lógica del sistema.
